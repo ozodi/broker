@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LoadBridge LLC – Freight Brokerage</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #117ACA;   /* Chase Blue */
+      --accent: #0A5DB0;    /* Darker blue accent */
+      --light-bg: #f0f6fb;
+    }
+    * {box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth;}
+    body {
+      font-family: 'Roboto', sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: var(--light-bg);
+    }
+
+    /* HERO with gradient overlay */
+    header {
+      background: linear-gradient(rgba(17,122,202,0.6), rgba(17,122,202,0.6)),
+        url('https://images.unsplash.com/photo-1593870868853-2c76b8d05012?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80')
+        center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 160px 20px;
+      position: relative;
+    }
+    header h1 {
+      font-size: 3.2rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+    }
+    header a button {
+      background: #fff;
+      color: var(--primary);
+      padding: 15px 35px;
+      border: none;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      font-weight: bold;
+      transition: all 0.3s;
+    }
+    header a button:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    /* NAV */
+    nav {
+      background: #fff;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      padding: 0;
+    }
+    nav li { margin: 0 15px; }
+    nav a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: bold;
+      padding: 15px 0;
+      display: block;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: var(--accent); }
+
+    /* SECTION STYLES */
+    section {
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    section:nth-child(even) {
+      background: #fff;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2.4rem;
+      color: var(--primary);
+      margin-bottom: 40px;
+    }
+    p { font-size: 1.1rem; }
+
+    /* SERVICES GRID with icons */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 20px;
+    }
+    .service-card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+    .service-card h3 {
+      margin-top: 15px;
+      color: var(--accent);
+      font-size: 1.3rem;
+    }
+    .service-icon {
+      font-size: 40px;
+      color: var(--primary);
+    }
+
+    /* CONTACT FORM */
+    form {
+      display: grid;
+      gap: 20px;
+      max-width: 600px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    }
+    input, textarea {
+      padding: 15px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      font-size: 1rem;
+    }
+    button[type="submit"] {
+      background: var(--primary);
+      color: #fff;
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background 0.3s;
+    }
+    button[type="submit"]:hover { background: var(--accent); }
+
+    footer {
+      background: var(--primary);
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+      margin-top: 60px;
+      clip-path: polygon(0 0, 100% 10%, 100% 100%, 0% 100%);
+    }
+    footer p { margin: 5px 0; font-size: 0.95rem; }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 2.2rem; }
+      header p { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>LoadBridge LLC</h1>
+    <p>Reliable Freight Brokerage Solutions</p>
+    <a href="#contact"><button>Get a Quote</button></a>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p style="text-align:center;max-width:800px;margin:auto;">
+      LoadBridge LLC is a U.S.-based freight brokerage company dedicated to connecting shippers with trusted carriers. We provide reliable, cost-effective, and transparent logistics services to keep your supply chain moving.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service-card">
+        <div class="service-icon">🚚</div>
+        <h3>Full Truckload (FTL)</h3>
+        <p>Dedicated truck capacity for large shipments across the U.S.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📦</div>
+        <h3>Less Than Truckload (LTL)</h3>
+        <p>Cost-effective solutions for smaller shipments.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">⚡</div>
+        <h3>Expedited Shipping</h3>
+        <p>Time-sensitive freight delivered quickly and safely.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🌎</div>
+        <h3>Cross-Border Freight</h3>
+        <p>Seamless shipping solutions across North America.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form action="https://formspree.io/f/your-form-id" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="tel" name="phone" placeholder="Your Phone Number">
+      <textarea name="message" rows="5" placeholder="Tell us about your shipment..." required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p style="margin-top:20px;text-align:center;">
+      Or reach us directly:<br>
+      📞 571-592-2828 <br>
+      ✉️ team@loadbridgellc.com
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 LoadBridge LLC – Freight Brokerage</p>
+    <p>📞 571-592-2828 | ✉️ team@loadbridgellc.com</p>
+  </footer>
+</body>
+</html>
